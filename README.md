@@ -1,0 +1,3 @@
+## Pinchi
+
+- 😄 Pronouns: He/Him
